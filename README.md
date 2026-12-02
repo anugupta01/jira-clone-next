@@ -1,4 +1,4 @@
-# Jira Clone — Next.js 16.4.6 Application
+# Jira Clone — Next.js 16.5.0 Application
 
 This repo is the **foundation + working board slice** of the conversion, plus.
 
