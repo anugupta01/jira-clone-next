@@ -1,10 +1,10 @@
-# Jira Clone — Next.js 16.5.0 Application
+# Jira Clone — Next.js 16.5.1 Application
 
 This repo is the **foundation + working board slice** of the conversion, plus.
 
 ## What's done (runnable now)
 
-- **Next.js 16 App Router + TypeScript + Tailwind v4** foundation.
+- **Next.js 16.5.1 App Router + TypeScript + Tailwind v4** foundation.
 - **Domain models** ported verbatim (`lib/models.ts`): `JIssue`, `JProject`,
   `JUser`, `JComment`, and the `IssueType` / `IssueStatus` / `IssuePriority`
   enums with their colour maps.
